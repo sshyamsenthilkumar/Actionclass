@@ -1,0 +1,90 @@
+ select the username and password using keys actions
+   
+package pratices;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.Keys;
+
+
+
+
+public class ActionClass {
+
+	public static void main(String[] args) throws InteruptedException {
+		
+		WebDriver browser=new ChromeDriver();
+        driver.manage().window().maximize();
+        driver.get("https://www.saucedemo.com/");
+
+		WebElement username=driver.findElement(By.id("username"));
+        WebElement password=driver.findElement(By.id("password"));
+
+       Actions actions= new Actions(driver);
+       actions.click(username)
+       actions.keyDown(Keys.CONTROL.sendkeys("a").keyUp(Keys.CONTROL)
+       actions.sendKeys(Keys.DELETE)
+       actions.sendKeys("standard_user")
+       actions.perform();
+
+       actions.click(password)
+       actions.keyDown(Keys.CONTROL.sendkeys("a").keyUp(Keys.CONTROL)
+       actions.sendKeys(Keys.DELETE)
+       actions.sendKeys("secret_sauce")
+       actions.perform();
+
+   Thread.sleep(3000);
+   driver.quit();
+  }
+
+}
+
+___________________ X ______________________
+
+
+Program to Login Using Actions
+
+package Pratices;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
+
+
+
+public class ActionClass {
+
+    public static void main(String[] args) throws InteruptedException {
+		
+		WebDriver browser=new ChromeDriver();
+        driver.manage().window().maximize();
+        driver.get("https://www.saucedemo.com/");
+
+		WebElement username=driver.findElement(By.id("username"));
+        WebElement password=driver.findElement(By.id("password"));
+        WebElement submitBtn = driver.findElement(By.id("loginButton"));
+
+
+
+       Actions actions= new Actions(driver);
+
+       actions.moveToElement(user)
+       actions.click()
+       actions.sendKeys("standarad_user")
+       actions.perform();
+
+       actions.moveToElement(Password)
+       actions.click()
+       actions.sendKeys("secret_sauce")
+       actions.perform();
+
+      actions.moveToElement(submitBtn).click().perform();
+
+   Thread.sleep(3000);
+   driver.quit();
+  }
+
+}
